@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no">
-  <title>Space Shooter Neon</title>
+  <title>Space Shooter Arcade - Neon Edition</title>
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
@@ -13,15 +13,22 @@
 
     <div id="start-screen" class="overlay-screen">
       <h1 class="neon-title">SPACE SHOOTER</h1>
-      <p>Use as setas ou <b>A/D</b> para mover</p>
-      <p>Pressione <b>Espaço</b> para atirar</p>
-      <button id="start-btn" class="neon-btn">INICIAR JOGO</button>
+      <div class="instructions">
+        <p><b>PC:</b> Mova com <span>A / D / W / S</span> ou <span>Setas</span></p>
+        <p>Atire com <span>Barra de Espaço</span></p>
+        <hr style="border-color: rgba(255,255,255,0.1); margin: 8px 0;">
+        <p><b>Mobile:</b> Arraste o dedo na tela para mover e atirar automaticamente.</p>
+      </div>
+      <button id="start-btn" class="btn-neon">INICIAR JOGO</button>
     </div>
 
     <div id="game-over-screen" class="overlay-screen hidden">
       <h1 class="neon-title-red">GAME OVER</h1>
-      <p>Pontuação Final: <span id="final-score">0</span></p>
-      <button id="restart-btn" class="neon-btn">JOGAR NOVAMENTE</button>
+      <div class="stats-board">
+        <p>Pontuação: <span id="final-score" style="color:#fff;">0</span></p>
+        <p>Recorde: <span id="high-score" style="color:#00f3ff;">0</span></p>
+      </div>
+      <button id="restart-btn" class="btn-neon">JOGAR NOVAMENTE</button>
     </div>
   </div>
 
