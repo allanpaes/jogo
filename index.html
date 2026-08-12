@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no">
+  <title>Space Shooter Neon</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div id="game-container">
+    <canvas id="gameCanvas"></canvas>
+
+    <div id="start-screen" class="overlay-screen">
+      <h1 class="neon-title">SPACE SHOOTER</h1>
+      <p>Use as setas ou <b>A/D</b> para mover</p>
+      <p>Pressione <b>Espaço</b> para atirar</p>
+      <button id="start-btn" class="neon-btn">INICIAR JOGO</button>
+    </div>
+
+    <div id="game-over-screen" class="overlay-screen hidden">
+      <h1 class="neon-title-red">GAME OVER</h1>
+      <p>Pontuação Final: <span id="final-score">0</span></p>
+      <button id="restart-btn" class="neon-btn">JOGAR NOVAMENTE</button>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
